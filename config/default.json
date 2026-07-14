@@ -1,0 +1,26 @@
+{
+  "paytable": {
+    "dealer_qualifies_rank": "Q",
+    "ante_bonus_requires_win": false,
+    "ante_bonus": {
+      "straight_flush": 5,
+      "three_of_a_kind": 4,
+      "straight": 1
+    },
+    "pair_plus": {
+      "straight_flush": 40,
+      "three_of_a_kind": 30,
+      "straight": 6,
+      "flush": 3,
+      "pair": 1
+    }
+  },
+  "simulation": {
+    "rounds": 1000000,
+    "seed": 12345,
+    "ante": 1.0,
+    "strategy": "q64",
+    "pair_plus_enabled": false,
+    "pair_plus_bet": 1.0
+  }
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "three-card-poker-sim"
+version = "0.1.0"
+description = "Config-driven Monte Carlo simulator for Three Card Poker (Ante & Play + Pair Plus)."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []          # reference engine is standard-library only
+
+[project.optional-dependencies]
+fast = ["numpy>=1.24"]                 # vectorized engine="numpy"
+yaml = ["pyyaml>=6.0"]                 # .yaml/.yml configs
+analysis = ["pandas>=2.0", "plotly>=5.0"]  # paytable sweep + interactive reports
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["three_card_poker"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-q"

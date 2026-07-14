@@ -1,0 +1,13 @@
+name: three-card-poker
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pyyaml        # optional: only for .yaml/.yml configs
+  - pytest        # dev: test runner
+  - numpy         # optional accelerator: powers the vectorized engine="numpy"
+# The reference engine (engine="python") needs NO third-party packages — it is
+# branchy per-hand control flow with O(1) streaming aggregation, so there is no
+# array math to vectorize and no dataset to hold. numpy is included only as an
+# opt-in performance backend (~50x serial). pandas is still not needed: it would
+# only help for post-run analysis (paytable/strategy sweeps, CSV export).
